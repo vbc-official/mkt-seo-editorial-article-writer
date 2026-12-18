@@ -1,0 +1,17 @@
+{
+  "name": "mkt-seo-editorial-article-writer",
+  "displayName": "Quy trình viết bài SEO chuyên sâu chuẩn E-E-A-T và ý định tìm kiếm",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-seo-editorial-article-writer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình viết bài SEO chuyên sâu chuẩn E-E-A-T và ý định tìm kiếm - lập dàn ý chi tiết (Content Brief) và biên soạn bài viết SEO chất lượng cao đáp ứng | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-seo-editorial-article-writer cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-seo-editorial-article-writer"
+  ]
+}
